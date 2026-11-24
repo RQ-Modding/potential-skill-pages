@@ -3,6 +3,11 @@
 Each section is a version of the mod, the `version` in `mod.json`. The release workflow copies the
 section of a tagged version into the release notes.
 
+## 1.1.1
+
+- The mod no longer registers `rq.skilllist.on_page`, deprecated in loader 2.70.0: it decides only
+  the buttons `rq.skilllist.install` adds, and the mod makes its own. No change in the game.
+
 ## 1.1.0
 
 Needs loader 2.17.0.

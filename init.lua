@@ -23,11 +23,6 @@ local function step(dir)
   return p
 end
 
-rq.skilllist.on_page(function(ctx)
-  if ctx.dir == 0 then return ctx.page end
-  return step(ctx.dir) or false
-end)
-
 local function tip()
   return string.format("Page %d of %d", rq.skilllist.page(), rq.skilllist.page_count())
 end
